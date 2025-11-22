@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur de Euro en FCFA</title>
+</head>
+<body>
+    <h2>Convertisseur Euro en FCFA</h2>
+    <label for="euro">Montant en £ :</label>
+    <input type="number" id="euro" oninput="convertir()">
+    <p id="resultat">Resultat : 0 FCFA</p>
+
+    <script>
+        function convertir() {
+            const euro = parseFloat(document.getElementById("euro").value);
+            const taux = 655.957;
+            const fcfa = (euro * taux).toFixed(0);
+            document.getElementById("resultat").textContent = "Resulta : " + "FCFA";
+        }
+    </script>
+</body>
+</html>
